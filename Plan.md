@@ -1,0 +1,1 @@
+Ég ættla að nota php til að setja inn og eyða uplísingum um skartgripi. Ég vill líka hafa eina info síðu sem að birtist þegar maður clickar á þann skartgrip sem maður vill skoða og þá á hún að innihalda meiri myndir af skartgripinum og uplisíngar. 
