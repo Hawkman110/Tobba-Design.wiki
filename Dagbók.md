@@ -4,4 +4,4 @@ Byrjaði á verkefninu í dag. Ég ákvað að nota verkefni 4 í VSH sem grunni
 
 4.4.2017:
 
-Í dag er ég búinn að vera að fínpússa og gera heimasíðuna flotta fyrir síma og er líka birjaður á fyrstu skartgripa síðuni
+Í dag er ég búinn að vera að fínpússa og gera heimasíðuna flotta fyrir síma og er líka birjaður á fyrstu skartgripa síðuni. Var samt bara að fatta það núna að ég þarf fyrst að búa til síðu sem gefur mér kleift að setja inn myndir og uplísingar um skartgripina áður en ég get haldið áfram með skartgripa sínuna.
