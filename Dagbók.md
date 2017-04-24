@@ -7,3 +7,6 @@ Byrjaði á verkefninu í dag. Ég ákvað að nota verkefni 4 í VSH sem grunni
 5.4.2017:
 Búinn að vera að tengja síðuna við gagnagrunn á phpmyadmin og bjó til input síðu fyrir hringir.html svo að það sé hægt að setja inn skartgripi. þarf samt að laga einhverjar villur af því þetta er ekki alveg að virka, hef samt eingar áhigjur. Fattaði loksins að mig vantaði bara viewport á síðurnar svo að þær aðlagast við síma.
 Kominn heim og var að laga villurnar sem voru að bögga mig og fínpússaði síðuna sem leyfir manni að bæta við skarti.
+
+24.4.2017:
+Í dag er ég búinn að ná að tengja síðuna alveg við gagnagruninn, þannig núna er hægt að geyma uplisingar um skartgripina þar en það er ekki alveg að virka hjá mér að sýna þær uplisingar á síðuni. Ég ættla reyna að láta þetta virka alveg í dag en ef ég næ því ekki þá spir ég Konna út í þetta á morgun.
