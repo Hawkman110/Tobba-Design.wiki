@@ -11,7 +11,10 @@ Kominn heim og var að laga villurnar sem voru að bögga mig og fínpússaði s
 24.4.2017:
 Í dag er ég búinn að ná að tengja síðuna alveg við gagnagruninn, þannig núna er hægt að geyma uplisingar um skartgripina þar en það er ekki alveg að virka hjá mér að sýna þær uplisingar á síðuni. Ég ættla reyna að láta þetta virka alveg í dag en ef ég næ því ekki þá spir ég Konna út í þetta á morgun.
 
-26,4,2017:
+26.4.2017:
 Í dag var ég dáldið seinn í tíma en ég náði loksins að láta uplisingarnar sem settar eru inn á baetaArmbond.php birtast á armbond.php, þannig núna get ég loksins haldið áfram með síðunna.
+
+27.4.2017:
+Í dag er ég aðeins búinn að vera að fínpússa, hanna og ákveða útlitið á síðunni sem sýnir skartgripina. Ég er búinn að setja max width á allar myndirnar þannig þær eru allar jafn stórar. Núna eða í næsta tíma er ég að fara að reyna að láta alla skartgripina birtast í inline-block af því núna birtast þær bara allar undir hvort annari sem er alls ekki flott.
 
 
