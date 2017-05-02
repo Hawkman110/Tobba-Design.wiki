@@ -17,4 +17,6 @@ Kominn heim og var að laga villurnar sem voru að bögga mig og fínpússaði s
 27.4.2017:
 Í dag er ég aðeins búinn að vera að fínpússa, hanna og ákveða útlitið á síðunni sem sýnir skartgripina. Ég er búinn að setja max width á allar myndirnar þannig þær eru allar jafn stórar. Núna eða í næsta tíma er ég að fara að reyna að láta alla skartgripina birtast í inline-block af því núna birtast þær bara allar undir hvort annari sem er alls ekki flott.
 
+2.5.2017:
+Í dag ættla ég að klára allar sýðurnar sem að eiga að sýna skartið. Þegar ég er búinn að því þá ættla ég að laga kóðan sem að birtir allar uplisingarnar, þannig að þegar maður horfir á síðunna í tölvu þá birtast skartgripirnir hlið við hlið í staðinn fyrir að vera bara fyrir neðan hvorn annan. Til að gera það þarf ég annaðhvort að setja php kóðan í html classa(ef það er hégt) eða breyta kóðanum bara aðalega í html. 
 
