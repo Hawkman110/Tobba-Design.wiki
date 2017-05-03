@@ -20,3 +20,5 @@ Kominn heim og var að laga villurnar sem voru að bögga mig og fínpússaði s
 2.5.2017:
 Í dag ættla ég að klára allar sýðurnar sem að eiga að sýna skartið. Þegar ég er búinn að því þá ættla ég að laga kóðan sem að birtir allar uplisingarnar, þannig að þegar maður horfir á síðunna í tölvu þá birtast skartgripirnir hlið við hlið í staðinn fyrir að vera bara fyrir neðan hvorn annan. Til að gera það þarf ég annaðhvort að setja php kóðan í html classa(ef það er hégt) eða breyta kóðanum bara aðalega í html. 
 
+3.5.2017:
+Síðan er basically tilbúin á símum allavega þegar það kemur af því hvernig hún á að líta út. Ég á samt eftir að gera heimasíðuna flottari á tölvum og svo þarf ég líka að fá skartið til að birtast hlið við hlið, þegar það er komið þá eru bara smá breytingar eftir annars er ég bara alveg að vera búinn.
