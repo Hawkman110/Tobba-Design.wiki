@@ -24,4 +24,7 @@ Kominn heim og var að laga villurnar sem voru að bögga mig og fínpússaði s
 Síðan er basically tilbúin á símum allavega þegar það kemur af því hvernig hún á að líta út. Ég á samt eftir að gera heimasíðuna flottari á tölvum og svo þarf ég líka að fá skartið til að birtast hlið við hlið, þegar það er komið þá eru bara smá breytingar eftir annars er ég bara alveg að vera búinn.
 
 6.5.2017:
-Núna byrtist allt loksins rétt á skart síðunnum Þurfti bara að breyta row-wrap í row wrap. Núna eru bara fúnpússanir eftir og svo þarf ég að gera heimasíðuna flottari annars er ég bara búinn. 
+Núna byrtist allt loksins rétt á skart síðunnum Þurfti bara að breyta row-wrap í row wrap. Núna eru bara fúnpússanir eftir og svo þarf ég að gera heimasíðuna flottari annars er ég bara búinn.
+
+7.5.2017:
+Í dag er síðasti dagurinn fyrir skilafrestin. Ég bætti við meira skarti á allar síðurnar svo það séu meiri enn bara einn skartgirpur á hverri síðu. Svo er ég líka búinn að fínpússa heimasíðunna og gera hana eins flotta og ég gat fyrir tölvur hefði samt vilja gera hana flottari, en núna þarf ég að skila verkefninu þannig þetta verður bara svona.  
